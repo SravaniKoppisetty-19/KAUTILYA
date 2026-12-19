@@ -7,7 +7,7 @@
 > **December 2026 · Local investigation prototype**
 > The core investigation runs locally after setup. The optional Gmail demonstration sends real messages to controlled inboxes. The bank portal simulates responses. Kautilya cannot move money, enforce a bank hold, establish guilt or authorize a refund.
 
-## Contents
+## Contents : 
 
 | Chapter | What you will learn |
 | --- | --- |
